@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Wear</title>
+  <link rel="icon" type="logo" href="favicon-32x32.png">
+  <link rel="stylesheet" href="stylos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+<header class="header">
+  <div class="menu container">
+    <div style="display: flex; align-items: center; gap: 10px;">
+      <a href="#" class="logo">happy wear</a>
+      <label for="menu" style="margin-left: 10px;">
+        <i class="fa-solid fa-bars"></i>
+      </label>
+    </div>
+    <input type="checkbox" id="menu" />
+    <nav class="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="contacto.html">Contact</a></li>
+        <li><a href="productos.html">Products</a></li>
+        <li><a href="acercade.html">About Us</a></li>
+      </ul>
+    </nav>
+    <div>
+      <ul>
+        <li class="submenu">
+          <a href="#" class="carrito-icono">
+            <i class="fa-solid fa-cart-shopping"></i>
+          </a>
+          <div id="carrito">
+            <table id="lista-carrito">
+              <thead>
+                <tr>
+                  <th>Image</th>
+                  <th>Name</th>
+                  <th>Price</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+            <a href="#" id="vaciar-carrito" class="btn-2">Empty cart</a>
+          </div>
+        </li>
+        <li>
+          <a href="#final" class="user-icono">
+            <i class="fa-solid fa-user"></i>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+  <section class="header-content container">
+    <div class="header-txt">
+      <h1>Special Offers!</h1>
+      <p>Discover our winter offers <br>on unique socks and accessories</p>
+    </div>
+  </section>
+
+  <section class="ofert container">
+    <div class="ofert-1">
+      <div class="ofert-img">
+        <img src="medias/ofertas/ofertas/1.png " alt="">
+      </div>
+      <div class="ofert-txt">
+        <h3>Socks of all kinds</h3>
+        <a href="#" class="btn-2">Information</a>
+      </div>
+    </div>
+    <div class="ofert-1">
+      <div class="ofert-img">
+        <img src="medias/ofertas/ofertas/1.png" alt="">
+      </div>
+      <div class="ofert-txt">
+        <h3>Winter gloves</h3>
+        <a href="#" class="btn-2">Information</a>
+      </div>
+    </div>
+
+    <div class="ofert-1">
+      <div class="ofert-img">
+        <img src="medias/ofertas/ofertas/2.png" alt="">
+      </div>
+      <div class="ofert-txt">
+        <h3>Scarves</h3>
+        <a href="#" class="btn-2">Information</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="product container" id="Product">
+    <h2>Products</h2>
+    <div class="product-content">
+
+      <div class="product">
+        <img src="medias/kiti/kiti1.avif" alt="">
+        <div class="product-txt">
+          <h3>Hello Kitty</h3>
+          <p>Premium quality</p>
+          <p class="precio">$4,000</p>
+          <a href="#" class="agregar-carrito btn-2" data-id="1">Add to cart</a>
+        </div>
+      </div>
+      <div class="product">
+        <img src="medias/kiti/kiti3.jpeg" alt="">
+        <div class="product-txt">
+          <h3>Hello Kitty</h3>
+          <p>Premium quality</p>
+          <p class="precio">$4,000</p>
+          <a href="#" class="agregar-carrito btn-2" data-id="1">Add to cart</a>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="medias/kiti/kiti4.jpeg" alt="">
+        <div class="product-txt">
+          <h3>Hello Kitty</h3>
+          <p>Premium quality</p>
+          <p class="precio">$4,000</p>
+          <a href="#" class="agregar-carrito btn-2" data-id="1">Add to cart</a>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="medias/princesas/princesasM.webp" alt="">
+        <div class="product-txt">
+          <h3>Disney Princesses</h3>
+          <p>Premium quality</p>
+          <p class="precio">$3,500</p>
+          <a href="#" class="agregar-carrito btn-2" data-id="2">Add to cart</a>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="medias/princesas/princesasM2.webp" alt="">
+        <div class="product-txt">
+          <h3>Disney Princesses</h3>
+          <p>Premium quality</p>
+          <p class="precio">$3,500</p>
+          <a href="#" class="agregar-carrito btn-2" data-id="2">Add to cart</a>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="medias/princesas/princesasM3.webp" alt="">
+        <div class="product-txt">
+          <h3>Disney Princesses</h3>
+          <p>Premium quality</p>
+          <p class="precio">$3,500</p>
+          <a href="#" class="agregar-carrito btn-2" data-id="2">Add to cart</a>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="medias/mediaslargas1.webp" alt="">
+        <div class="product-txt">
+          <h3>Colorful</h3>
+          <p>Premium quality</p>
+          <p class="precio">$6,000</p>
+          <a href="#" class="agregar-carrito btn-2" data-id="3">Add to cart</a>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="medias/mediaslargas2.webp" alt="">
+        <div class="product-txt">
+          <h3>Colorful</h3>
+          <p>Premium quality</p>
+          <p class="precio">$6,000</p>
+          <a href="#" class="agregar-carrito btn-2" data-id="4">Add to cart</a>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="medias/coloridas3.jpg" alt="">
+        <div class="product-txt">
+          <h3>Colorful</h3>
+          <p>Premium quality</p>
+          <p class="precio">$6,000</p>
+          <a href="#" class="agregar-carrito btn-2" data-id="4">Add to cart</a>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="medias/diseño1.jpg" alt="">
+        <div class="product-txt">
+          <h3>Patterned</h3>
+          <p>Premium quality</p>
+          <p class="precio">$4,000</p>
+          <a href="#" class="agregar-carrito btn-2" data-id="4">Add to cart</a>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="medias/diseño2.jpg" alt="">
+        <div class="product-txt">
+          <h3>Patterned</h3>
+          <p>Premium quality</p>
+          <p class="precio">$4,000</p>
+          <a href="#" class="agregar-carrito btn-2" data-id="4">Add to cart</a>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="medias/diseño3.webp" alt="">
+        <div class="product-txt">
+          <h3>Patterned</h3>
+          <p>Premium quality</p>
+          <p class="precio">$4,000</p>
+          <a href="#" class="agregar-carrito btn-2" data-id="4">Add to cart</a>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="medias/basicas.webp" alt="">
+        <div class="product-txt">
+          <h3>Basic colors</h3>
+          <p>Premium quality</p>
+          <p class="precio">$4,000</p>
+          <a href="#" class="agregar-carrito btn-2" data-id="4">Add to cart</a>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="medias/basicas2.webp" alt="">
+        <div class="product-txt">
+          <h3>Basic colors</h3>
+          <p>Premium quality</p>
+          <p class="precio">$4,000</p>
+          <a href="#" class="agregar-carrito btn-2" data-id="4">Add to cart</a>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="medias/basicas3.jpg" alt="">
+        <div class="product-txt">
+          <h3>Basic colors</h3>
+          <p>Premium quality</p>
+          <p class="precio">$4,000</p>
+          <a href="#" class="agregar-carrito btn-2" data-id="4">Add to cart</a>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <section id="About Us" class="container" style="padding: 60px 20px; text-align: center;">
+    <h2 style="color: #f80178; font-size: 40px; text-transform: uppercase; margin-bottom: 20px;">About Us</h2>
+    <p style="font-size: 18px; color: #333;">
+      We are <strong>Happy Wear</strong>, a brand born with the dream of bringing joy and style to every step.
+      We specialize in socks and accessories with unique designs for all ages.
+      Our mission is to offer comfortable, beautiful, and high-quality products. Thank you for being with us!
+    </p>
+  </section>
+
+
+    <section id="Contact" class="container" style="padding: 60px 20px; text-align: center;">
+      <h2 style="color: #f80178; font-size: 40px; text-transform: uppercase; margin-bottom: 20px;">
+        Don’t have an account? Create one
+      </h2>
+      <form action="login2.php" method="post">
+        <form style="max-width: 600px; margin: auto;">
+          <input id="usuario" type="text" placeholder="Full name" required
+            style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 5px;">
+          <input id="email" type="email" placeholder="Email" required
+            style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 5px;">
+          <input id="contraseña" placeholder="Password" type="password" required
+            style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 5px;"></textarea>
+          <br><br>
+          <button type="submit" class="btn-2">Register</button>
+          <div class="iniciar">
+            <a href="crear.html">Log in</a>
+          </div>
+        </form>
+      </form>
+    </section>
+
+    <script>
+      window.addEventListener('scroll', function () {
+        const logoScroll = document.querySelector('.logo-scroll');
+        const headerTxt = document.querySelector('.header-txt');
+        const scrollTop = window.scrollY;
+        const triggerPoint = headerTxt.offsetTop + headerTxt.offsetHeight;
+
+        if (scrollTop >= triggerPoint) {
+          if (logoScroll) logoScroll.style.display = 'block';
+        } else {
+          if (logoScroll) logoScroll.style.display = 'none';
+        }
+      });
+    </script>
+   <footer id="final">
+    <div class="abajo">
+      <p>© All rights reserved 2025</p>
+      <p>We are not just another company</p>
+    </div>
+  </footer>
+</body>
+</html>

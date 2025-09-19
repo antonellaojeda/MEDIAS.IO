@@ -1,0 +1,228 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+:root {
+  --header-height: 120px; /* ajustá según tu header */
+}
+
+body {
+  padding-top: var(--header-height);
+}
+.header {
+  height: var(--header-height);
+}
+
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background-color: #ffffb6;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px 40px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  gap: 10px;
+}
+
+.menu {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 25px;
+  color: #ff84be;
+  text-transform: uppercase;
+  font-weight: 800;
+}
+
+.menu .navbar ul li {
+  position: relative;
+  float: left;
+}
+
+.menu .navbar ul li a {
+  font-size: 18px;
+  padding: 28px;
+  color: #f63e94;
+  display: block;
+}
+
+#menu {
+  display: none;
+}
+
+.menu-icono {
+  width: 25px;
+}
+
+.menu label {
+  cursor: pointer;
+  display: none;
+}
+
+.submenu {
+  position: relative;
+}
+
+#carrito {
+  display: none;
+  position: absolute;
+  right: 0;
+  backdrop-filter: blur(10px);
+  top: 100%;
+  z-index: 10;
+  background-color: #ff83bf;
+  padding: 20px;
+  min-width: 400px;
+  box-shadow: 0 0 10px rgba(255, 40, 129, 0.1);
+}
+
+.submenu:hover #carrito {
+  display: block;
+}
+
+table {
+  width: 100%;
+}
+
+th, td {
+  color: white;
+}
+
+.btn-2 {
+  display: inline-block;
+  padding: 7px 10px;
+  margin-top: 10px;
+  background-color: #f80178;
+  color: #ffb6ea;
+  border-radius: 7px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    padding: 30px;
+    text-align: center;
+  }
+
+  .menu .navbar ul {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .menu .navbar ul li {
+    float: none;
+  }
+
+  .menu label {
+    display: block;
+  }
+
+  #menu:checked ~ .navbar {
+    display: block;
+  }
+
+  .navbar {
+    display: none;
+    flex-direction: column;
+    background-color: #ffffb6;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+  }
+}
+
+
+/* ---------- CONTACTO ---------- */
+.contacto {
+  text-align: center;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+.contacto h2 {
+  font-size: 32px;
+  color: #f63e94;
+  margin-bottom: 30px;
+}
+
+.redes {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 400px;
+  margin: 0 auto 40px;
+}
+
+.redes div {
+  background: #ffffb6;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.redes div:hover {
+  transform: scale(1.03);
+}
+
+.redes p {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.redes a {
+  display: inline-block;
+  padding: 10px 18px;
+  background: #f63e94;
+  color: #fff;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: background 0.3s ease;
+}
+
+.redes a:hover {
+  background: #ff84be;
+}
+
+/* ---------- MAPA RESPONSIVO ---------- */
+.mapa {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.mapa iframe {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
